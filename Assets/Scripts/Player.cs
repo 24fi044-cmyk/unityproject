@@ -12,8 +12,9 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
+        float speed = 1.0f; //5.0だと速すぎたため1.0
         var inputValue = _inputMove.ReadValue<Vector2>();
-        var direction = new Vector3(inputValue.x, 0, 0).normalized * 0.001f;
+        var direction = new Vector3(inputValue.x, 0, 0).normalized * speed * Time.deltaTime;
         this.transform.Translate(direction, Space.World);
     }
 
