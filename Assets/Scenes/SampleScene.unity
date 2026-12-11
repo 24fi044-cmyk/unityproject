@@ -396,7 +396,7 @@ GameObject:
   - component: {fileID: 416607541}
   - component: {fileID: 416607540}
   - component: {fileID: 416607544}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Ball
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -683,7 +683,7 @@ GameObject:
   - component: {fileID: 596398767}
   - component: {fileID: 596398766}
   - component: {fileID: 596398765}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Wall Hidden
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -844,7 +844,7 @@ GameObject:
   - component: {fileID: 1041378566}
   - component: {fileID: 1041378565}
   - component: {fileID: 1041378564}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -956,7 +956,7 @@ GameObject:
   - component: {fileID: 1047004306}
   - component: {fileID: 1047004305}
   - component: {fileID: 1047004304}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: wallBottom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1090,7 +1090,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -97, y: 105}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1065951344
@@ -1207,7 +1207,7 @@ GameObject:
   - component: {fileID: 1100867347}
   - component: {fileID: 1100867346}
   - component: {fileID: 1100867345}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: wallTop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1399,14 +1399,7 @@ GameObject:
   - component: {fileID: 1612506184}
   - component: {fileID: 1612506183}
   - component: {fileID: 1612506187}
-  - component: {fileID: 1612506188}
-  - component: {fileID: 1612506189}
-  - component: {fileID: 1612506190}
-  - component: {fileID: 1612506191}
-  - component: {fileID: 1612506193}
-  - component: {fileID: 1612506192}
-  - component: {fileID: 1612506194}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: bar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1518,90 +1511,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3f9b5e7f557e09a45bf326b616154fc4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
---- !u!114 &1612506188
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1612506182}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3f9b5e7f557e09a45bf326b616154fc4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
---- !u!114 &1612506189
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1612506182}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3f9b5e7f557e09a45bf326b616154fc4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
---- !u!114 &1612506190
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1612506182}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3f9b5e7f557e09a45bf326b616154fc4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
---- !u!114 &1612506191
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1612506182}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3f9b5e7f557e09a45bf326b616154fc4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
---- !u!114 &1612506192
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1612506182}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3f9b5e7f557e09a45bf326b616154fc4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
---- !u!114 &1612506193
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1612506182}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3f9b5e7f557e09a45bf326b616154fc4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
---- !u!114 &1612506194
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1612506182}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3f9b5e7f557e09a45bf326b616154fc4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
+  resetUI: {fileID: 8408144725490694399, guid: 0e316a837ec33c74aa975e4b40b7739e, type: 3}
 --- !u!1 &1697417695
 GameObject:
   m_ObjectHideFlags: 0
@@ -1611,7 +1521,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1697417696}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: Walls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1651,7 +1561,7 @@ GameObject:
   - component: {fileID: 1850256893}
   - component: {fileID: 1850256892}
   - component: {fileID: 1850256891}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: wallLeft
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1763,7 +1673,7 @@ GameObject:
   - component: {fileID: 1873519526}
   - component: {fileID: 1873519525}
   - component: {fileID: 1873519524}
-  m_Layer: 0
+  m_Layer: 10
   m_Name: wallRight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
